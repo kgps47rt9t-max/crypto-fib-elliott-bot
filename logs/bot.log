@@ -1483,3 +1483,12 @@
 2026-12-18 08:56:19,117 | INFO     | main | Current equity: 1056.17 USDT | Cash: 861.32 | Position: YES
 2026-12-18 08:56:19,117 | INFO     | main |   Side: short | Entry: 46054.66 | Size: 0.004116
 2026-12-18 08:56:19,117 | INFO     | main | Single run finished.
+2026-12-18 15:28:21,837 | INFO     | main | ============================================================
+2026-12-18 15:28:21,837 | INFO     | main | SINGLE RUN (GitHub Actions mode)
+2026-12-18 15:28:21,837 | INFO     | main | ============================================================
+2026-12-18 15:28:21,838 | INFO     | src.state | State loaded. Cash: 861.32 | In position: True
+2026-12-18 15:28:21,844 | INFO     | src.data_feed | DataFeed initialized: okx | BTC/USDT | 4h
+2026-12-18 15:28:23,784 | INFO     | src.state | State saved. Cash: 861.32
+2026-12-18 15:28:23,786 | INFO     | main | Current equity: 1054.66 USDT | Cash: 861.32 | Position: YES
+2026-12-18 15:28:23,786 | INFO     | main |   Side: short | Entry: 46054.66 | Size: 0.004116
+2026-12-18 15:28:23,786 | INFO     | main | Single run finished.
