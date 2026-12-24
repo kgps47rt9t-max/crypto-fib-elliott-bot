@@ -1717,3 +1717,12 @@
 2026-12-24 03:47:51,259 | INFO     | main | Current equity: 1046.64 USDT | Cash: 861.32 | Position: YES
 2026-12-24 03:47:51,259 | INFO     | main |   Side: short | Entry: 46054.66 | Size: 0.004116
 2026-12-24 03:47:51,259 | INFO     | main | Single run finished.
+2026-12-24 10:59:46,102 | INFO     | main | ============================================================
+2026-12-24 10:59:46,102 | INFO     | main | SINGLE RUN (GitHub Actions mode)
+2026-12-24 10:59:46,103 | INFO     | main | ============================================================
+2026-12-24 10:59:46,103 | INFO     | src.state | State loaded. Cash: 861.32 | In position: True
+2026-12-24 10:59:46,109 | INFO     | src.data_feed | DataFeed initialized: okx | BTC/USDT | 4h
+2026-12-24 10:59:47,769 | INFO     | src.state | State saved. Cash: 861.32
+2026-12-24 10:59:47,771 | INFO     | main | Current equity: 1041.92 USDT | Cash: 861.32 | Position: YES
+2026-12-24 10:59:47,771 | INFO     | main |   Side: short | Entry: 46054.66 | Size: 0.004116
+2026-12-24 10:59:47,771 | INFO     | main | Single run finished.
