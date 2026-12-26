@@ -10,7 +10,7 @@
     "take_profit_2": 38657.752,
     "entry_time": "2026-12-17T19:26:12.699335+00:00",
     "reason": "Bearish swing retracement into 50-61.8% Fib | Swing 12.8%",
-    "current_price": 49941.8,
+    "current_price": 50015.7,
     "remaining_size": 0.004116
   },
   "peak_equity": 1057.195755010777,
@@ -65,5 +65,5 @@
       "entry_reason": "Bearish swing retracement into 50-61.8% Fib | Swing 16.1%"
     }
   ],
-  "last_run": "2026-12-25T21:42:48.388802+00:00"
+  "last_run": "2026-12-26T01:52:43.956989+00:00"
 }
